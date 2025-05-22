@@ -1,6 +1,15 @@
 # About Project
 Subscription Payment Service
 
+# Service Endpoints
+
+Purpose | Address
+-- | --
+Airflow UI | http://localhost:8082
+Flower (모니터링) | http://localhost:5556
+Spring API | http://localhost:8080
+MySQL 연결 | port: 3309, user: root, password: subpay
+
 # Test Code Style Guide
 ## BehaviorSpec – Readable and Structured Test Scenarios
 We use BehaviorSpec from Kotest to describe test cases in a behavior-driven style.
